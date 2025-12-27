@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>HirePro — Smart Hiring Platform</title>
+
+  <!-- Fonts & Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="project.css">
+</head>
+
+<body>
+
+<!-- LOGIN PAGE -->
+<div id="loginPage" class="login-page">
+  <div class="login-card">
+    <h2>🔐 HirePro Login</h2>
+    <input id="username" placeholder="Username">
+    <input id="password" type="password" placeholder="Password">
+    <button class="btn" onclick="login()">Login / Sign Up</button>
+  </div>
+</div>
+
+<!-- MAIN APP -->
+<div id="appPage" style="display:none;">
+
+<header>
+  <div class="brand">
+    <i class="fa-solid fa-crown"></i>
+    <h1>HirePro</h1>
+  </div>
+
+  <div class="search-wrap">
+    <input id="topSearch" placeholder="Search skills or location">
+  </div>
+
+  <button class="btn" onclick="logout()">Logout</button>
+</header>
+
+<section class="hero">
+  <h2>Hire Verified Professionals Instantly</h2>
+</section>
+
+<section class="container">
+  <div class="categories">
+    <div class="cat">Web Developer</div>
+    <div class="cat">Designer</div>
+    <div class="cat">Electrician</div>
+    <div class="cat">Plumber</div>
+    <div class="cat">Doctor</div>
+    <div class="cat">Tutor</div>
+    <div class="cat">Fitness</div>
+    <div class="cat">Lawyer</div>
+  </div>
+</section>
+
+<section class="container">
+  <input id="searchInput" placeholder="Search..."
+    style="width:100%;padding:14px;border-radius:14px;border:none">
+  <div id="proList" class="grid"></div>
+</section>
+
+</div>
+
+<!-- JS -->
+<script src="script.js"></script>
+</body>
+</html>
